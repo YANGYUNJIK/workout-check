@@ -284,7 +284,7 @@ function pct(a,b){return b>0?Math.round(a/b*100):0}
 function swap(arr,i,j){if(j<0||j>=arr.length)return;var t=arr[i];arr[i]=arr[j];arr[j]=t}
 
 /* ---------- default data (사용자 백업 기준 초기값) ---------- */
-var DEFAULT_DATA={"v":2,"lib":[{"id":"duprfbgnrj","name":"스트레칭","items":[{"id":"brvh24if4r","name":"의자에 다리올리기","detail":"80회 × 4세트","link":"https://youtu.be/3rjqSiFyMoA?si=QH7K6hl9f1GuVlc2"},{"id":"0mbj32n5y8","name":"의자 달리기","detail":"40초 × 3세트","link":"https://youtu.be/wbVfY8ya_HY?si=LZFlJf-_G3wsb1Jg"},{"id":"c80tburucn","name":"사이드 다리올리기","detail":"40 × 2세트","link":""},{"id":"wcbpu1c6ef","name":"15초 숨참기","detail":"15초 × 3세트","link":""},{"id":"zup0z1v3i3","name":"데드버그","detail":"15회 × 3세트","link":"https://youtu.be/0whLn2cgFF4?si=OzXlHgEyWg-zrzD7"},{"id":"syuqhrrtok","name":"어깨터치","detail":"40초 × 1세트","link":""},{"id":"egb753zpd4","name":"플랭크","detail":"40초 × 1세트","link":"https://youtu.be/_X5r_Q8dmVc?si=Qg8VNiLZ-0EI5jSv"},{"id":"d3um3rh6m0","name":"역방향 플랭크","detail":"40초 × 1세트","link":""}]},{"id":"75g2gepnrj","name":"복근","items":[{"id":"lic87khnrj","name":"레그레이즈","detail":"15회 × 3세트","link":"https://youtu.be/EDDxh2uLXTY?si=xaV4TYpSwWq1eor2"},{"id":"7wpxp0bnrj","name":"플러터킥","detail":"15회 × 3세트","link":""},{"id":"06nmwqonrj","name":"AB슬라이드","detail":"15회 × 3세트","link":"https://youtu.be/0whLn2cgFF4?si=TyIqeY3n3oazVAPj"},{"id":"89ty0h4nrj","name":"사이드 토터치","detail":"15회 × 3세트","link":"https://youtu.be/atE79gknBZk?si=ic1BKnMNVfJftbJe"},{"id":"diprpninrj","name":"전신 크런치","detail":"15회 × 3세트","link":"https://youtu.be/atE79gknBZk?si=ic1BKnMNVfJftbJe"},{"id":"8ksaukmtn3","name":"할로우 홀드","detail":"30초 × 1세트","link":"https://youtu.be/0whLn2cgFF4?si=TyIqeY3n3oazVAPj"}]},{"id":"0k8didtnrj","name":"등·어깨","items":[{"id":"alblb1anrj","name":"덤벨 숄더","detail":"10회 × 3세트","link":""},{"id":"w2w47ounrj","name":"벤트오버 덤벨로우","detail":"15회 × 3세트","link":"https://youtu.be/atE79gknBZk?si=jKzjrHunzaSkByXD"},{"id":"lji78udnrj","name":"사이드 레터럴 라이즈","detail":"20회 × 3세트","link":"https://youtu.be/atE79gknBZk?si=ic1BKnMNVfJftbJe"},{"id":"s5e5zkinrj","name":"덤벨 풀 오버","detail":"10회 × 3세트","link":""},{"id":"kqrx10wbey","name":"비하인드 렛 풀다운","detail":"10회 × 3세트","link":"https://youtu.be/atE79gknBZk?si=IHLXXKQS7tYnuYyD"}]},{"id":"gw622kmnrj","name":"푸쉬업","items":[{"id":"axyuo9lnrj","name":"니푸쉬업","detail":"10회 × 3세트","link":"https://youtu.be/atE79gknBZk?si=IHLXXKQS7tYnuYyD"},{"id":"atvu8pwnrj","name":"딥클라인 푸쉬업","detail":"10회 × 3세트","link":"https://youtu.be/atE79gknBZk?si=IHLXXKQS7tYnuYyD"},{"id":"zy0g5emnrj","name":"인클라인 푸쉬업","detail":"N회 × 2세트","link":"https://youtu.be/atE79gknBZk?si=IHLXXKQS7tYnuYyD"},{"id":"0a7ayecnrj","name":"인비티드 로우 푸쉬업","detail":"10회 × 3세트","link":"https://youtu.be/0whLn2cgFF4?si=OzXlHgEyWg-zrzD7"}]},{"id":"xwqhurinrj","name":"하체","items":[{"id":"ltb292cnrj","name":"스쿼트","detail":"15회 × 3세트","link":"https://youtu.be/CHxNRtri0kQ?si=ddzXsxFJX3KBRKeA"},{"id":"dajrnn4nrj","name":"스플릿 스쿼트","detail":"10회 × 3세트","link":"https://youtu.be/0whLn2cgFF4?si=OzXlHgEyWg-zrzD7"},{"id":"t7p7zu7kjr","name":"불가리안 스플릿","detail":"15회 × 3세트","link":"https://youtu.be/0whLn2cgFF4?si=TyIqeY3n3oazVAPj"}]},{"id":"5tqkc58czl","name":"팔","items":[{"id":"9tydewbfan","name":"ㅣ","detail":"ㅣ","link":""}]},{"id":"gdusgoykli","name":"","items":[]}],"place":[[{"sec":"duprfbgnrj","off":[]},{"sec":"75g2gepnrj","off":[]},{"sec":"0k8didtnrj","off":[]}],[{"sec":"duprfbgnrj","off":[]},{"sec":"gw622kmnrj","off":[]},{"sec":"xwqhurinrj","off":[]}],[{"sec":"5tqkc58czl","off":[]},{"sec":"duprfbgnrj","off":[]},{"sec":"gw622kmnrj","off":[]},{"sec":"0k8didtnrj","off":[]},{"sec":"75g2gepnrj","off":[]},{"sec":"xwqhurinrj","off":[]}],[{"sec":"duprfbgnrj","off":[]},{"sec":"75g2gepnrj","off":[]},{"sec":"0k8didtnrj","off":[]}],[{"sec":"duprfbgnrj","off":[]},{"sec":"gw622kmnrj","off":[]},{"sec":"xwqhurinrj","off":[]}],[{"sec":"5tqkc58czl","off":[]}],[]],"log":{}};
+var DEFAULT_DATA={"v":2,"lib":[{"id":"duprfbgnrj","name":"스트레칭","items":[{"id":"brvh24if4r","name":"의자 다리올리기","detail":"80회 × 4세트","link":"https://youtu.be/3rjqSiFyMoA?si=QH7K6hl9f1GuVlc2"},{"id":"0mbj32n5y8","name":"의자 달리기","detail":"40초 × 3세트","link":"https://youtu.be/wbVfY8ya_HY?si=LZFlJf-_G3wsb1Jg"},{"id":"c80tburucn","name":"사이드 다리올리기","detail":"40 × 2세트","link":""},{"id":"wcbpu1c6ef","name":"15초 숨참기","detail":"15초 × 3세트","link":""},{"id":"zup0z1v3i3","name":"데드버그","detail":"15회 × 3세트","link":"https://youtu.be/0whLn2cgFF4?si=OzXlHgEyWg-zrzD7"},{"id":"syuqhrrtok","name":"어깨터치","detail":"40초 × 1세트","link":""},{"id":"egb753zpd4","name":"플랭크","detail":"40초 × 1세트","link":"https://youtu.be/_X5r_Q8dmVc?si=Qg8VNiLZ-0EI5jSv"},{"id":"d3um3rh6m0","name":"역방향 플랭크","detail":"40초 × 1세트","link":""}]},{"id":"75g2gepnrj","name":"복근","items":[{"id":"lic87khnrj","name":"레그레이즈","detail":"15회 × 3세트","link":"https://youtu.be/EDDxh2uLXTY?si=xaV4TYpSwWq1eor2"},{"id":"7wpxp0bnrj","name":"플러터킥","detail":"15회 × 3세트","link":""},{"id":"06nmwqonrj","name":"AB슬라이드","detail":"15회 × 3세트","link":"https://youtu.be/0whLn2cgFF4?si=TyIqeY3n3oazVAPj"},{"id":"89ty0h4nrj","name":"사이드 토터치","detail":"15회 × 3세트","link":"https://youtu.be/atE79gknBZk?si=ic1BKnMNVfJftbJe"},{"id":"diprpninrj","name":"전신 크런치","detail":"15회 × 3세트","link":"https://youtu.be/atE79gknBZk?si=ic1BKnMNVfJftbJe"},{"id":"8ksaukmtn3","name":"할로우 홀드","detail":"40초 × 1세트","link":"https://youtu.be/0whLn2cgFF4?si=TyIqeY3n3oazVAPj"}],"color":1},{"id":"0k8didtnrj","name":"등·어깨","items":[{"id":"alblb1anrj","name":"덤벨 숄더","detail":"10회 × 3세트","link":""},{"id":"w2w47ounrj","name":"벤트오버 덤벨로우","detail":"15회 × 3세트","link":"https://youtu.be/atE79gknBZk?si=jKzjrHunzaSkByXD"},{"id":"lji78udnrj","name":"사이드 레터럴 라이즈","detail":"20회 × 3세트","link":"https://youtu.be/atE79gknBZk?si=ic1BKnMNVfJftbJe"},{"id":"s5e5zkinrj","name":"덤벨 풀 오버","detail":"10회 × 3세트","link":""},{"id":"kqrx10wbey","name":"비하인드 렛풀다운","detail":"10회 × 3세트","link":"https://youtu.be/atE79gknBZk?si=IHLXXKQS7tYnuYyD"}],"color":3},{"id":"gw622kmnrj","name":"푸쉬업","items":[{"id":"axyuo9lnrj","name":"노말 푸쉬업","detail":"10회 × 3세트","link":"https://youtu.be/atE79gknBZk?si=IHLXXKQS7tYnuYyD"},{"id":"atvu8pwnrj","name":"딥클라인 푸쉬업","detail":"10회 × 3세트","link":"https://youtu.be/atE79gknBZk?si=IHLXXKQS7tYnuYyD"},{"id":"zy0g5emnrj","name":"인클라인 푸쉬업","detail":"N회 × 2세트","link":"https://youtu.be/atE79gknBZk?si=IHLXXKQS7tYnuYyD"},{"id":"0a7ayecnrj","name":"인비티드 로우 푸쉬업","detail":"10회 × 3세트","link":"https://youtu.be/0whLn2cgFF4?si=OzXlHgEyWg-zrzD7"},{"id":"p59u6nycxt","name":"다이아몬드 푸쉬","detail":"10회 × 3세트","link":""}],"color":7},{"id":"xwqhurinrj","name":"하체","items":[{"id":"ltb292cnrj","name":"스쿼트","detail":"15회 × 3세트","link":"https://youtu.be/CHxNRtri0kQ?si=ddzXsxFJX3KBRKeA"},{"id":"dajrnn4nrj","name":"스플릿 스쿼트","detail":"10회 × 3세트","link":"https://youtu.be/0whLn2cgFF4?si=OzXlHgEyWg-zrzD7"},{"id":"t7p7zu7kjr","name":"불가리안 스플릿","detail":"15회 × 3세트","link":"https://youtu.be/0whLn2cgFF4?si=TyIqeY3n3oazVAPj"}],"color":6},{"id":"5tqkc58czl","name":"팔","items":[{"id":"9tydewbfan","name":"벤치딥스","detail":"15회 × 3세트","link":"https://www.youtube.com/watch?v=xK68FIFWdnI"},{"id":"5ih6em7zse","name":"덤벨 킥백","detail":"10회 × 3세트","link":"https://www.youtube.com/watch?v=xK68FIFWdnI"},{"id":"wlw0a890b0","name":"덤벨컬","detail":"10회 × 3세트","link":"https://www.youtube.com/watch?v=xK68FIFWdnI"},{"id":"4sxhqulnps","name":"해머컬","detail":"10회 × 3세트","link":"https://www.youtube.com/watch?v=xK68FIFWdnI"},{"id":"lsxghu5y82","name":"사이드 해머컬","detail":"10회 × 3세트","link":"https://www.youtube.com/watch?v=xK68FIFWdnI"}],"color":4}],"place":[[{"sec":"duprfbgnrj","off":[]},{"sec":"75g2gepnrj","off":[]},{"sec":"0k8didtnrj","off":[]}],[{"sec":"duprfbgnrj","off":[]},{"sec":"gw622kmnrj","off":[]},{"sec":"xwqhurinrj","off":[]}],[{"sec":"5tqkc58czl","off":[]}],[{"sec":"duprfbgnrj","off":[]},{"sec":"75g2gepnrj","off":[]},{"sec":"0k8didtnrj","off":[]}],[{"sec":"duprfbgnrj","off":[]},{"sec":"gw622kmnrj","off":[]},{"sec":"xwqhurinrj","off":[]}],[{"sec":"5tqkc58czl","off":[]}],[]],"log":{}};
 function sampleData(){return JSON.parse(JSON.stringify(DEFAULT_DATA))}
 
 /* ---------- state + migration ---------- */
@@ -325,6 +325,28 @@ function normalize(o){
   }
   if(Array.isArray(o.plan)&&o.plan.length===7)return migrateV1(o);
   return null;
+}
+/* 붙여넣은 백업 정리: BOM·보이지 않는 글자·앞뒤 설명 제거, 스마트 따옴표 보정 */
+function parseBackup(text){
+  var t=String(text||'').replace(/[\u200B-\u200D\u2060\uFEFF]/g,'').replace(/\u00A0/g,' ');
+  var a=t.indexOf('{'),b=t.lastIndexOf('}');
+  if(a<0||b<a){
+    var e0=new Error('empty');
+    e0.userMsg=t.trim()?'백업 내용에서 { } 를 찾지 못했어요. 앞뒤가 잘리지 않았는지 확인해주세요. (붙여넣은 글자 수 '+t.length+')':'붙여넣은 내용이 없어요. 칸을 길게 눌러 붙여넣기 해주세요.';
+    throw e0;
+  }
+  t=t.slice(a,b+1);
+  var obj;
+  try{obj=JSON.parse(t)}catch(e1){
+    try{obj=JSON.parse(t.replace(/[\u201C\u201D\u201E\u201F\u2033]/g,'"'))}catch(e2){
+      var e=new Error('json');
+      e.userMsg='백업 글자가 중간에 잘렸거나 바뀌었어요. 처음부터 끝까지 한 번에 복사했는지 확인해주세요. (글자 수 '+t.length+', 끝 '+t.slice(-8)+')';
+      throw e;
+    }
+  }
+  var n=normalize(obj);
+  if(!n){var e3=new Error('shape');e3.userMsg='이 앱의 백업 형식이 아니에요. "백업 만들기"로 만든 내용인지 확인해주세요.';throw e3}
+  return n;
 }
 var mem=null;
 function load(){
@@ -748,10 +770,9 @@ document.addEventListener('click',function(e){
       break;
     case 'bk-restore':
       try{
-        var o=normalize(JSON.parse(document.getElementById('bk').value));
-        if(!o)throw new Error('bad');
+        var o=parseBackup(document.getElementById('bk').value);
         snapshotUndo();state=o;save();render();toast('백업에서 복원했어요.',true);
-      }catch(err){toast('백업 내용을 읽을 수 없어요. 전체를 그대로 붙여넣었는지 확인해주세요.')}
+      }catch(err){toast(err&&err.userMsg?err.userMsg:'백업 내용을 읽을 수 없어요. 전체를 그대로 붙여넣었는지 확인해주세요.')}
       break;
     case 'reset-sample':
       snapshotUndo();
